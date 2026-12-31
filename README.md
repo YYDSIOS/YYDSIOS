@@ -21,9 +21,9 @@
 
 ## 📈 GitHub 统计
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YYDSIOS&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=YYDSIOS&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YYDSIOS&theme=tokyonight&layout=compact&langs_count=6)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=YYDSIOS&theme=tokyonight&layout=compact&langs_count=6)
 
 ## 💬 联系我
 
